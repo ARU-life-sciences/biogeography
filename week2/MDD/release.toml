@@ -1,0 +1,9 @@
+[metadata]
+name = "The Mammal Diversity Database"
+version = "v2.3"
+release_date = "2025-09-01"
+mdd_file = "MDD_v2.3_6836species.csv"
+synonym_file = "Species_Syn_v2.3.csv"
+# Optional notes
+zenodo_citation = "Mammal Diversity Database. (2025). Mammal Diversity Database (Version 2.3) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.17033774"
+remarks = "This is an incremental release that documents 6,836 total species, of which 113 are recently extinct (+1 from previous version) and 6,723 are extant (17 domestic extant, 6,705 wild extant)."
